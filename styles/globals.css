@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #080a0e;
+  --surface: #0e1117;
+  --surface2: #141820;
+  --border: #1e2530;
+  --accent: #00d4ff;
+  --accent2: #ff6b35;
+  --text: #e8eaf0;
+  --muted: #5a6278;
+  --current-glow: rgba(0, 212, 255, 0.15);
+  --upcoming-glow: rgba(255, 107, 53, 0.1);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
