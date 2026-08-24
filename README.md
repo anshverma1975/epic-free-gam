@@ -1,5 +1,7 @@
 # Epic Free Games 🎮
 
+<img src="https://api.visitorbadge.io/api/VisitorHit?user=anshverma1975&repo=epic-free-game-tracker&label=VIEWS&countColor=7c3aed&labelColor=1e1b4b" alt="Views" />
+
 A minimal web app that shows the current and upcoming free games on the Epic Games Store.
 
 ## Deploy to Vercel (2 minutes)
